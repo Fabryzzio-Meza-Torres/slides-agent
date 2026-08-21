@@ -1,0 +1,7 @@
+anthropic>=0.68
+pydantic>=2.6
+google-auth>=2.30
+google-auth-oauthlib>=1.2
+google-api-python-client>=2.130
+matplotlib>=3.9
+python-dotenv>=1.0
